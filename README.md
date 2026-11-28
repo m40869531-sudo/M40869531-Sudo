@@ -12,5 +12,3 @@ Welcome to my GitHub profile! I am a tech enthusiast exploring software developm
 - Artificial Intelligence & Agentic Workflows
 - Git & Version Control
 
-## 📫 How to reach me
-- **Email:** [ضع بريدك الإلكتروني هنا لتأكيد أنك شخص حقيقي]
